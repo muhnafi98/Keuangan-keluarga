@@ -1,0 +1,9 @@
+# Backup & ekspor berisi data keuangan pribadi, jangan diunggah
+dompetkeluarga-backup-*.json
+transaksi-dompetkeluarga-*.csv
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
